@@ -39,7 +39,7 @@ UefiMain (
 
   if (IsRunningInVm ()) {
     Print (L"Running inside a VM. Exiting.\n");
-    return EFI_SUCCESS;
+    return EFI_UNSUPPORTED;
   }
 
   /* Initialize the MP topology information */
